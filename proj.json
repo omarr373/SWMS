@@ -1,0 +1,46 @@
+{
+  "access_control": {
+    "cards": {
+      "246EF1A3": { "role": "admin", "name": "Admin Moataz" },
+      "6D4C1321": { "role": "supplier", "name": "General Supplier" },
+      "BD87CE21": { "role": "consumer", "name": "General Consumer" },
+      "E735EE5A": { "role": "sup_access_r1", "name": "Room 1 Supplier Key" },
+      "679EDA5A": { "role": "sup_access_r2", "name": "Room 2 Supplier Key" },
+      "B795BB5A": { "role": "sup_access_r3", "name": "Room 3 Supplier Key" },
+      "A748005B": { "role": "con_access_r1", "name": "Room 1 Consumer Key" },
+      "079DE95A": { "role": "con_access_r2", "name": "Room 2 Consumer Key" },
+      "3741DF5A": { "role": "con_access_r3", "name": "Room 3 Consumer Key" }
+    }
+  },
+  "orders": {
+    "today": {
+      "supplier": {
+        "room1": 50,
+        "room2": 0,
+        "room3": 20
+      },
+      "consumer": {
+        "room1": 5,
+        "room2": 10,
+        "room3": 0
+      }
+    }
+  },
+  "inventory": {
+    "room1": { "count": 100, "name": "Electronics" },
+    "room2": { "count": 50, "name": "Groceries" },
+    "room3": { "count": 200, "name": "Frozen Goods" }
+  },
+  "status": {
+    "main_gate": {
+      "door_open": false,
+      "alarm_active": false,
+      "last_access_by": "none"
+    },
+    "corridor": {
+      "fire_alarm": false,
+      "room3_temp": 24.5,
+      "room3_fan": false
+    }
+  }
+}
